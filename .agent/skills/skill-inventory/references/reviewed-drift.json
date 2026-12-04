@@ -75,6 +75,7 @@
     "qa": "Expected shared-brain skill in ~/.agent/skills; retained at its canonical registry. Reviewed 2026-07-15.",
     "raycast-commands": "Expected ~/.agent/skills/ entry (shared-brain agentic-stack skill). Baselined 2026-06-03 when ~/.agents/ (plural) was retired; ~/.agent/skills/ is now the canonical secondary registry per ~/.claude/CLAUDE.md.",
     "rea": "Expected shared-brain REA scenario planning router in ~/.agent/skills; intentionally not mirrored into Claude/Codex roots. Reviewed 2026-10-19.",
+    "recipe-inventory": "Expected shared-brain skill in ~/.agent/skills for Obsidian recipe and kitchen technique inventory; no mirrors. Reviewed 2026-12-03 (Paseo #513).",
     "request-refactor-plan": "Expected shared-brain skill in ~/.agent/skills; retained at its canonical registry. Reviewed 2026-07-15.",
     "research": "Expected shared-brain skill in ~/.agent/skills; retained at its canonical registry. Reviewed 2026-07-15.",
     "resolving-merge-conflicts": "Expected shared-brain skill in ~/.agent/skills; retained at its canonical registry. Reviewed 2026-07-15.",
