@@ -7,6 +7,13 @@
 - **Copied brains start clean.** Installer copies exclude task state, staged/rejected candidates, snapshots, runtime ledgers, and backup artifacts, then reseed the required workspace, review queue, and episodic log. Curated lessons remain available as seed knowledge.
 - **Stale workspace archival self-heals.** Archiving keeps a fresh `WORKSPACE.md` in place rather than leaving a tracked path deleted.
 - **Zed support is explicit and non-destructive.** The new adapter installs a project-root `.rules` file with `merge_or_alert`, weak detection, documentation, and regression tests.
+- **Claude Code/shared hook capture stores metadata only** (upstream #66, #67). Episodic entries use project- or `~`-relative paths (`<external>` otherwise), input key names, and character counts instead of raw edit/write content, raw `tool_input` dumps, or raw tool output/error text. Gemini/Codex/Copilot/pi capture inherits this through the governed capture library.
+- **Loop event export copied arbitrary text** (upstream #64). `data_layer_export.py` redacts loop `event`/`status`/`decision` values outside the set the loop supervisor writes to `unknown`.
+- **MiniMax ignored `max_tokens`** (upstream #65). The OpenAI-wire call now forwards `max_tokens`.
+- **`test_learn_episodic_mirror.py` leaked module stubs** (upstream #65). Stubbed `sys.modules` entries are restored after import; candidate JSON is read as UTF-8.
+
+### Docs
+- License scope is documented: `NOTICE` and `docs/licensing.md` record that Apache 2.0 covers original Agentic Stack work and does not relicense third-party components (upstream 8fd5726).
 
 All notable changes to this project.
 
