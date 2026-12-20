@@ -1,7 +1,6 @@
 # Permissions
 
-The pre_tool_call hook reads this file and enforces it before any tool
-invocation. Humans edit this file; the agent does not.
+Humans edit this file; the agent does not. This file is enforced by each harness's native permissions/deny rules (e.g. Claude Code settings.json / settings.local.json); the pre_tool_call hook is an unwired library, not an active enforcement hook.
 
 ## Always allowed (no approval)
 - Read any file in the project directory.
