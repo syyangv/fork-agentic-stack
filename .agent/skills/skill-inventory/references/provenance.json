@@ -249,5 +249,8 @@
     "travel-memory-card-duo": "custom",
     "travel-memory-sticker-card": "custom",
     "nutrition-intake": "custom"
+  },
+  "upstream_release_pins": {
+    "obsidianmd/obsidian-skills": "1.2.4 (43d0e1faa2c671b07264cfd5e2406d6f5745eba5)"
   }
 }
