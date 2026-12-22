@@ -116,7 +116,8 @@
     "writing-fragments": "revised",
     "writing-great-skills": "revised",
     "writing-shape": "revised",
-    "obsidian-math": "custom"
+    "obsidian-math": "custom",
+    "socratic-tutor": "revised"
   },
   "claude": {
     "agent-reach": "revised",
@@ -218,7 +219,8 @@
     "paseo-leader": "custom",
     "vocal": "custom",
     "obsidian-show-covers": "custom",
-    "obsidian-math": "custom"
+    "obsidian-math": "custom",
+    "socratic-tutor": "revised"
   },
   "codex": {
     "ask-claude": "custom",
